@@ -1,709 +1,100 @@
-﻿<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Camzyu - Webcam For PC</title>
-
-  <!-- SEO & Social Meta -->
-  <meta name="description" content="Turn your Android phone into a professional webcam for PC. Compatible with OBS Studio, Zoom, Microsoft Teams, Google Meet, Discord, Skype, and PC video apps.">
-  <meta name="keywords" content="Camzyu, Webcam For PC, PC Webcam, PC Camera, OBS Studio, Zoom, Google Meet, Microsoft Teams, Discord, Skype, Android Webcam, 4K streaming, low latency, USB camera, wireless camera, YBR Digital">
-  <meta name="author" content="YBR Digital">
-  <meta name="robots" content="index, follow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Camzyu — Android webcam for Windows and Linux</title>
+  <meta name="description" content="Use your Android phone as a webcam over Wi-Fi or USB tethering. Get Camzyu Connect for Windows or try the Linux preview on Ubuntu 24.04.">
   <link rel="canonical" href="https://ybrdigital.github.io/camzyu/">
-
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://ybrdigital.github.io/camzyu/">
-  <meta property="og:title" content="Camzyu - Webcam For PC">
-  <meta property="og:description" content="Turn your Android phone into a professional webcam for PC. Compatible with OBS Studio, Zoom, Microsoft Teams, Google Meet, Discord, Skype, and PC video apps.">
-  <meta property="og:image" content="https://ybrdigital.github.io/camzyu/assets/img/hero-obs-phone-setup.png">
-
-  <!-- Twitter / X -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://ybrdigital.github.io/camzyu/">
-  <meta name="twitter:title" content="Camzyu - Webcam For PC">
-  <meta name="twitter:description" content="Turn your Android phone into a professional webcam for PC. Compatible with OBS Studio, Zoom, Microsoft Teams, Google Meet, Discord, Skype, and PC video apps.">
-  <meta name="twitter:image" content="https://ybrdigital.github.io/camzyu/assets/img/hero-obs-phone-setup.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="assets/img/logo.png">
-  <link rel="apple-touch-icon" href="assets/img/icon_512.png">
-
-  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-  <!-- Bootstrap 5.3.3 CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- FontAwesome 6 CDN -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-  <!-- Custom Stylesheet -->
+  <link rel="icon" href="assets/img/logo.png">
   <link rel="stylesheet" href="css/style.css">
-
-  <!-- Structured Data (JSON-LD) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Camzyu PC Plugin",
-    "operatingSystem": "Windows 10, Windows 11 (64-bit)",
-    "applicationCategory": "MultimediaApplication",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
-    "description": "Turn your Android phone into a professional webcam for PC. Compatible with OBS Studio, Zoom, Microsoft Teams, Google Meet, Discord, Skype, and PC video applications.",
-    "softwareVersion": "1.0.0",
-    "author": {
-      "@type": "Organization",
-      "name": "YBR Digital",
-      "url": "https://www.ybrdigital.in"
-    },
-    "downloadUrl": "https://ybrdigital.github.io/camzyu/assets/downloads/v1.0.0/Camzyu-Windows-v1.0.0-Setup.exe"
-  }
-  </script>
 </head>
-<body>
-
-  <!-- Ambient Glow Effects -->
-  <div class="ambient-glow-wrapper">
-    <div class="ambient-glow-1"></div>
-    <div class="ambient-glow-2"></div>
-  </div>
-
-  <!-- ====================================================================
-       Sticky Navigation Bar
-       ==================================================================== -->
-  <nav class="navbar navbar-expand-lg navbar-custom fixed-top" id="mainNav">
-    <div class="container-fluid px-lg-4 px-xl-5">
-      <a class="navbar-brand" href="#home">
-        <img src="assets/img/logo.png" alt="Camzyu Logo" width="34" height="34">
-        <span>Camzyu</span>
-      </a>
-      <button class="navbar-toggler text-white border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
-        <i class="fas fa-bars fs-4 text-green"></i>
-      </button>
-
-      <div class="collapse navbar-collapse" id="navMenu">
-        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
-          <li class="nav-item"><a class="nav-link" href="#how-it-works">How It Works</a></li>
-          <li class="nav-item"><a class="nav-link" href="#download">Download</a></li>
-          <li class="nav-item"><a class="nav-link" href="#documentation">Documentation</a></li>
-          <li class="nav-item"><a class="nav-link" href="https://github.com/ybrdigital/camzyu" target="_blank" rel="noopener noreferrer"><i class="fab fa-github me-1"></i> GitHub</a></li>
-          <li class="nav-item"><a class="nav-link" href="#support">Support</a></li>
-        </ul>
-
-        <div class="navbar-actions d-flex align-items-center gap-2">
-          <a href="https://play.google.com/store/apps/details?id=com.briyoom.camzyu" target="_blank" rel="noopener noreferrer" class="btn-nav-outline">
-            <i class="fab fa-google-play me-1 text-green"></i> Google Play
-          </a>
-          <a href="#download" class="btn-primary-green primary-download-btn py-2 px-3 fs-sm">
-            <i class="fas fa-download"></i> Download for Windows
-          </a>
+<body id="home">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="#45bcff" d="M3 2v20l10-10z"/><path fill="#33d18b" d="M3 2l10 10 3-3z"/><path fill="#ff5064" d="M3 22l10-10 3 3z"/><path fill="#ffcc49" d="M13 12l3-3 5 3-5 3z"/></symbol>
+</svg>
+<header><nav class="wrap" aria-label="Main">
+  <a class="brand" href="#home"><img src="assets/img/logo.png" width="42" height="42" alt="">Camzyu</a>
+  <div class="links"><a href="#how-it-works">How it works</a><a href="#download">Downloads</a><a href="#faq">FAQ</a></div>
+  <a class="button small" href="https://play.google.com/store/apps/details?id=com.briyoom.camzyu"><svg aria-hidden="true"><use href="#play"/></svg>Google Play</a>
+</nav></header>
+<main>
+  <section class="hero">
+    <div class="wrap intro">
+      <div class="copy">
+        <a href="#download" class="announcement"><b>NEW</b> Linux preview now available <span>→</span></a>
+        <h1>Your phone.<br><em>Your webcam.</em></h1>
+        <p>Turn your Android camera into a webcam for Windows or Linux. Connect over Wi-Fi or USB tethering for video calls, recordings and live streams.</p>
+        <div class="actions">
+          <a class="button primary" href="#download"><svg aria-hidden="true"><use href="#down"/></svg>Download Connect</a>
+          <a class="button" href="#how-it-works">Setup guide <span>↘</span></a>
         </div>
       </div>
-    </div>
-  </nav>
-
-  <!-- ====================================================================
-       Hero Section
-       ==================================================================== -->
-  <section class="hero-section" id="home">
-    <div class="container">
-      <div class="row justify-content-center text-center">
-        <div class="col-lg-11 col-xl-10">
-          <div class="hero-pill">
-            <i class="fas fa-check-circle"></i>
-            <span>Camzyu PC Plugin <span class="dynamic-version-tag">v1.0.0</span> &bull; 100% Free Software</span>
-          </div>
-
-          <h1 class="hero-title">
-            Your Android Phone. <br class="d-none d-md-block">
-            Your <span class="text-gradient">Professional PC Camera</span>.
-          </h1>
-
-          <p class="hero-desc mx-auto">
-            Turn your Android smartphone into a high-quality wireless or USB camera for Zoom, Teams, Meet, Discord, and OBS Studio with ultra-low latency and crystal-clear video.
-          </p>
-
-          <!-- Verified Feature Highlights -->
-          <div class="hero-highlights-grid">
-            <span class="hero-badge-tag"><i class="fas fa-circle"></i> Compatible with OBS Studio, Zoom, Teams, Meet &amp; Discord</span>
-            <span class="hero-badge-tag"><i class="fas fa-circle"></i> Up to 4K UHD</span>
-            <span class="hero-badge-tag"><i class="fas fa-circle"></i> Up to 60 FPS</span>
-            <span class="hero-badge-tag"><i class="fas fa-circle"></i> Wi-Fi &amp; USB Tethering</span>
-            <span class="hero-badge-tag"><i class="fas fa-circle"></i> DirectShow Virtual Camera</span>
-            <span class="hero-badge-tag"><i class="fas fa-circle"></i> Ultra Low Latency</span>
-          </div>
-
-          <!-- CTAs -->
-          <div class="d-flex flex-wrap justify-content-center align-items-center gap-3">
-            <a href="assets/downloads/v1.0.0/Camzyu-Windows-v1.0.0-Setup.exe" class="btn-primary-green primary-download-btn" download>
-              <i class="fab fa-windows fs-5"></i>
-              <span>Download for Windows</span>
-            </a>
-            <a href="https://github.com/ybrdigital/camzyu" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">
-              <i class="fab fa-github fs-5"></i>
-              <span>View on GitHub</span>
-            </a>
-          </div>
-
-          <!-- Hero Visual: Android phone connected to Windows PC -->
-          <div class="hero-visual-card">
-            <img src="assets/img/hero-obs-phone-setup.png" alt="Camzyu Android Phone connected to Windows PC" width="1870" height="841" loading="eager">
-          </div>
+      <div class="visual">
+        <div class="rings" aria-hidden="true"></div>
+        <div class="phone"><img fetchpriority="high" src="assets/img/hero-obs-phone-setup.png" alt="Camzyu streaming a live outdoor concert from an Android phone"></div>
+        <div class="signal" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 8Q12 0 22 8M5 12Q12 6 19 12M8 16Q12 12 16 16M12 19v.5"/></svg>
+          <div>Connected<small>Wi-Fi</small></div>
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- ====================================================================
-       Features Section (9 Confirmed Feature Cards)
-       ==================================================================== -->
-  <section class="section-py" id="features">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">Engineered for Creators &amp; Professionals</span>
-        <h2 class="section-title">Professional HD Webcam for Windows PC</h2>
-        <p class="section-subtitle">
-          Everything you need to turn your mobile device into a dedicated, broadcast-grade video camera source compatible with OBS Studio, Zoom, Teams, Google Meet, Discord, and more.
-        </p>
-      </div>
-
-      <div class="row g-4">
-        <!-- Feature 1 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="feature-card">
-            <div class="feature-icon-box">
-              <i class="fas fa-tv"></i>
-            </div>
-            <h3>4K UHD Video Streaming</h3>
-            <p>Broadcast crystal-clear 1080p and pristine 4K UHD resolutions directly into your video meetings and streaming scenes with rich color fidelity and sharp detail.</p>
-          </div>
-        </div>
-
-        <!-- Feature 2 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="feature-card">
-            <div class="feature-icon-box">
-              <i class="fas fa-gauge-high"></i>
-            </div>
-            <h3>Up to 60 FPS</h3>
-            <p>Silky-smooth high-framerate video capture engineered for live gameplay streaming, tutorials, product reviews, and esports without jitter.</p>
-          </div>
-        </div>
-
-        <!-- Feature 3 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="feature-card">
-            <div class="feature-icon-box">
-              <i class="fas fa-bolt-lightning"></i>
-            </div>
-            <h3>Ultra Low Latency</h3>
-            <p>Direct peer-to-peer transmission pipeline optimized for real-time responsiveness over Wi-Fi and USB, eliminating awkward video lag.</p>
-          </div>
-        </div>
-
-        <!-- Feature 4 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="feature-card">
-            <div class="feature-icon-box">
-              <i class="fas fa-wifi"></i>
-            </div>
-            <h3>Wireless Wi-Fi Streaming</h3>
-            <p>Wire-free broadcast freedom across your local 5 GHz Wi-Fi network with automatic UDP device discovery on port 7113.</p>
-          </div>
-        </div>
-
-        <!-- Feature 5 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="feature-card">
-            <div class="feature-icon-box">
-              <i class="fab fa-usb"></i>
-            </div>
-            <h3>USB Tethering</h3>
-            <p>Plug-and-play wired connectivity via standard Android USB tethering for ultra-low latency and rock-solid stability in noisy RF environments.</p>
-          </div>
-        </div>
-
-        <!-- Feature 6 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="feature-card">
-            <div class="feature-icon-box">
-              <i class="fas fa-plug"></i>
-            </div>
-            <h3>Universal DirectShow Webcam</h3>
-            <p>System-wide virtual camera (<code class="text-green">Camzyu</code>) recognized natively in OBS Studio, Zoom, Microsoft Teams, Google Meet, Discord, Skype, and browsers.</p>
-          </div>
-        </div>
-
-        <!-- Feature 7 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="feature-card">
-            <div class="feature-icon-box">
-              <i class="fas fa-sliders"></i>
-            </div>
-            <h3>Remote Studio Controls</h3>
-            <p>Convenient PC desktop controls to adjust zoom presets (1x, 1.5x, 2x), flash / torch, autofocus modes, and exposure compensation remotely with 1 click.</p>
-          </div>
-        </div>
-
-        <!-- Feature 8 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="feature-card">
-            <div class="feature-icon-box">
-              <i class="fas fa-shield-halved"></i>
-            </div>
-            <h3>100% Private Local P2P</h3>
-            <p>Zero cloud servers and zero data logging. All live video streams are transmitted directly over your local Wi-Fi subnet or direct USB tethering cable.</p>
-          </div>
-        </div>
-
-        <!-- Feature 9 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="feature-card">
-            <div class="feature-icon-box">
-              <i class="fas fa-microchip"></i>
-            </div>
-            <h3>Hardware-Accelerated Encoding</h3>
-            <p>Leverages Android MediaCodec hardware encoders (H.264 / HEVC) paired with native FFmpeg decoding on Windows for optimal CPU performance.</p>
-          </div>
-        </div>
-      </div>
+  <div class="compat" id="features"><div class="wrap">
+    <span>Works with</span>
+    <strong class="zoom">zoom</strong>
+    <strong><svg viewBox="0 0 30 24" aria-hidden="true"><path d="M0 5h6v14H0zm1-1 4-4h14q3 0 3 3v3H7V4zm6 14h15v3q0 3-3 3H3q-3 0-3-4h7zm10-11h5v10h-5zm6 1 7-5v18l-7-5z"/></svg>Google Meet</strong>
+    <strong><svg viewBox="0 0 30 26" aria-hidden="true"><circle cx="16" cy="5" r="5"/><circle cx="26" cy="7" r="3"/><path d="M23 12h7v5q0 6-7 5zM14 11h8v8q0 8-9 7l-4-3h5zM0 8h13v14H0zm3 3v2h2.5v6h2v-6H10v-2z" fill-rule="evenodd"/></svg>Teams</strong>
+    <strong><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="13" fill="none" stroke="currentColor"/><path id="swirl" d="M4 13C6 3 18 5 16 15Q12 6 4 13"/><use href="#swirl" transform="rotate(120 14 14)"/><use href="#swirl" transform="rotate(240 14 14)"/></svg>OBS Studio</strong>
+    <strong><svg viewBox="0 0 30 24" aria-hidden="true"><path fill-rule="evenodd" d="M5 3 11 1l1 2h6l1-2 6 2q5 8 5 16l-7 4-2-3 2-1q-8 3-16 0l2 1-2 3-7-4Q0 11 5 3m5 7a2.5 3 0 1 0 .01 0m10 0a2.5 3 0 1 0 .01 0"/></svg>Discord</strong>
+  </div></div>
+  <section class="wrap block" id="download">
+    <div class="label">Downloads &nbsp; / &nbsp; v1.2.0</div>
+    <h2>Get Camzyu Connect</h2>
+    <p>Install the free desktop plugin and get <a href="https://play.google.com/store/apps/details?id=com.briyoom.camzyu">Camzyu for Android ↗</a>.</p>
+    <div class="grid">
+      <article>
+        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 1h10.4v10.4H1zm11.6 0H23v10.4H12.6zM1 12.6h10.4V23H1zm11.6 0H23V23H12.6z"/></svg>Windows</h3>
+        <p>Windows 10 or 11 · 64-bit</p>
+        <a class="button primary" href="https://github.com/ybrdigital/camzyu/releases/download/v1.2.0/Camzyu-Windows-v1.2.0-Setup.exe"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows</a>
+        <small>EXE · 12.5 MB · Unsigned installer</small>
+      </article>
+      <article>
+        <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="3" width="22" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="m5 8 4 4-4 4m6 0h7" fill="none" stroke="currentColor" stroke-width="2"/></svg>Linux <b>Preview</b></h3>
+        <p>Ubuntu 24.04 · x86-64</p>
+        <a class="button primary" href="https://github.com/ybrdigital/camzyu/releases/download/v1.2.0/Camzyu-Linux-v1.2.0-x86_64.deb"><svg aria-hidden="true"><use href="#down"/></svg>Download for Linux</a>
+        <small>DEB · 87 KB &nbsp; / &nbsp; <a href="https://github.com/ybrdigital/camzyu/releases/download/v1.2.0/Camzyu-Linux-v1.2.0-x86_64.tar.gz">tar.gz archive</a> · <a href="#linux">Install guide</a></small>
+      </article>
     </div>
+    <div class="meta"><a href="https://github.com/ybrdigital/camzyu/releases/tag/v1.2.0">Release notes ↗</a><a href="release/SHA256SUMS.txt">SHA-256 checksums</a></div>
   </section>
-
-  <!-- ====================================================================
-       How It Works (Three-Step Process)
-       ==================================================================== -->
-  <section class="section-py" id="how-it-works" style="background: rgba(14, 20, 34, 0.4);">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">Quick Setup</span>
-        <h2 class="section-title">Get Streaming in Three Simple Steps</h2>
-        <p class="section-subtitle">
-          Connect your Android phone to your PC over Wi-Fi or wired USB in under two minutes.
-        </p>
-      </div>
-
-      <div class="row g-4">
-        <!-- Step 1 -->
-        <div class="col-lg-4">
-          <div class="step-card">
-            <span class="step-number">01</span>
-            <div class="step-badge"><i class="fab fa-android"></i> Android</div>
-            <h3 class="mb-3">Install Camzyu on Android</h3>
-            <p class="text-muted-custom mb-3">
-              Download and launch Camzyu from the Google Play Store on your Android smartphone (Android 8.0 or newer).
-            </p>
-            <a href="https://play.google.com/store/apps/details?id=com.briyoom.camzyu" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-nav-outline">
-              <i class="fab fa-google-play me-1 text-green"></i> Get on Google Play
-            </a>
-          </div>
-        </div>
-
-        <!-- Step 2 -->
-        <div class="col-lg-4">
-          <div class="step-card">
-            <span class="step-number">02</span>
-            <div class="step-badge"><i class="fab fa-windows"></i> Windows</div>
-            <h3 class="mb-3">Install Camzyu on Windows</h3>
-            <p class="text-muted-custom mb-3">
-              Download and run the free Windows installer setup wizard. The software automatically installs and registers the DirectShow virtual camera driver on your PC.
-            </p>
-            <a href="#download" class="btn btn-sm btn-nav-outline">
-              <i class="fas fa-download me-1 text-green"></i> Download Installer
-            </a>
-          </div>
-        </div>
-
-        <!-- Step 3 -->
-        <div class="col-lg-4">
-          <div class="step-card">
-            <span class="step-number">03</span>
-            <div class="step-badge"><i class="fas fa-video"></i> Connect &amp; Stream</div>
-            <h3 class="mb-3">Select Camzyu in Any Tool</h3>
-            <p class="text-muted-custom mb-3">
-              Open your favorite tool—<strong>OBS Studio, Zoom, Microsoft Teams, Google Meet, Discord, or Skype</strong>. Choose <strong>Camzyu</strong> as your video camera to start streaming!
-            </p>
-            <a href="https://github.com/ybrdigital/camzyu/blob/main/docs/installation.md" class="btn btn-sm btn-nav-outline" target="_blank" rel="noopener noreferrer">
-              <i class="fas fa-book me-1 text-green"></i> View Setup Guide
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
+  <section class="wrap block" id="how-it-works">
+    <div class="label" id="documentation">Setup guide</div>
+    <h2>From phone to video call</h2>
+    <ol>
+      <li><h3>Install both apps</h3>Get <a href="https://play.google.com/store/apps/details?id=com.briyoom.camzyu">Camzyu on Google Play</a> and <a href="#download">Connect for your desktop</a>. On Windows, run the installer and reopen your video apps.
+        <details id="linux"><summary>Ubuntu installation</summary>
+          <p>Open a terminal in the folder containing the .deb package and run</p>
+          <pre><code>sudo apt install linux-headers-$(uname -r) ./Camzyu-Linux-v1.2.0-x86_64.deb
+sudo camzyu-camera-setup</code></pre>
+          <p>This sets up a V4L2 loopback camera at boot. Secure Boot may require module enrollment and a reboot. Launch Connect as your normal user. <a href="https://github.com/ybrdigital/camzyu/blob/main/docs/installation.md">Full instructions ↗</a></p>
+        </details>
+      </li>
+      <li><h3>Connect your phone</h3>Open Connect on your computer. Join the same trusted Wi-Fi network on both devices or enable USB tethering on your phone. Tap <strong>Start Streaming</strong> in Camzyu. Discovery is automatic.</li>
+      <li><h3>Choose your camera</h3>Open the video settings in your meeting or streaming app and select <strong>Camzyu</strong> as your camera. In OBS Studio, add a Video Capture Device source first.</li>
+    </ol>
   </section>
-
-
-  <!-- ====================================================================
-       Download Section
-       ==================================================================== -->
-  <section class="section-py" id="download">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">Official Release</span>
-        <h2 class="section-title">Download Camzyu PC Plugin</h2>
-        <p class="section-subtitle">
-          Free, high-performance PC installer. Compatible with OBS Studio, Zoom, Microsoft Teams, Google Meet, Discord, Skype, and all DirectShow video apps.
-        </p>
-      </div>
-
-      <div class="row justify-content-center">
-        <div class="col-lg-10 col-xl-9">
-          <div class="download-master-box">
-            <div class="row align-items-center g-4 mb-4">
-              <div class="col-md-7">
-                <div class="d-flex align-items-center gap-3 mb-3">
-                  <img src="assets/img/logo.png" alt="Camzyu Logo" width="56" height="56" class="rounded-3 shadow-sm">
-                  <div>
-                    <h3 class="mb-1 fs-4">Camzyu PC Plugin</h3>
-                    <div class="d-flex align-items-center gap-2 flex-wrap">
-                      <span class="badge bg-success-subtle text-green border border-success-subtle px-2 py-1 fs-xs fw-bold dynamic-version-tag">v1.0.0</span>
-                    </div>
-                  </div>
-                </div>
-                <p class="text-muted-custom fs-sm mb-0">
-                  Native installer for your PC. Installs the DirectShow virtual camera (Camzyu) driver with system companion controls.
-                </p>
-              </div>
-
-              <div class="col-md-5 text-md-end">
-                <a href="assets/downloads/v1.0.0/Camzyu-Windows-v1.0.0-Setup.exe" class="btn-primary-green primary-download-btn w-100 py-3 fs-6" download>
-                  <i class="fas fa-download fs-5"></i>
-                  <div>
-                    <div class="fw-bold">Download for PC</div>
-                    <div class="fs-xs fw-normal opacity-75">Windows 10 / 11 (64-bit) &bull; <span class="dynamic-file-size">12.4 MB</span></div>
-                  </div>
-                </a>
-              </div>
-            </div>
-
-            <!-- Specs Grid -->
-            <div class="row g-2">
-              <div class="col-sm-6 col-md-3">
-                <div class="spec-badge-pill">
-                  <i class="fab fa-windows"></i>
-                  <span>Windows 10 / 11 (64-bit)</span>
-                </div>
-              </div>
-              <div class="col-sm-6 col-md-3">
-                <div class="spec-badge-pill">
-                  <i class="fas fa-microchip"></i>
-                  <span>Architecture: x64</span>
-                </div>
-              </div>
-              <div class="col-sm-6 col-md-3">
-                <div class="spec-badge-pill">
-                  <i class="fas fa-video"></i>
-                  <span>DirectShow &bull; PC Apps</span>
-                </div>
-              </div>
-              <div class="col-sm-6 col-md-3">
-                <div class="spec-badge-pill">
-                  <i class="fas fa-gift"></i>
-                  <span>100% Free Software</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+  <section class="wrap block" id="faq">
+    <div class="label">FAQ</div><h2>Common questions</h2>
+    <details id="freeware"><summary>Is Camzyu free?</summary><p>Camzyu Connect is free on both platforms. The Android app has a free mode with a watermark and an optional Pro upgrade.</p></details>
+    <details><summary>Does my video go through the cloud?</summary><p>The stream travels directly between your phone and computer. Pairing is automatic and the stream is unencrypted, so use a trusted private network or USB tethering.</p></details>
+    <details><summary>Why isn’t my phone showing up?</summary><p>Start streaming on your phone and check that your network allows devices to communicate. Guest Wi-Fi often blocks discovery. Try USB tethering or see the <a href="https://github.com/ybrdigital/camzyu/blob/main/docs/troubleshooting.md">troubleshooting guide</a>.</p></details>
+    <details><summary>What’s included in the Linux preview?</summary><p>The Ubuntu build provides a V4L2 webcam and a PipeWire input called Camzyu Microphone. Enable audio on your phone to use it. Testing used simulated phone streams. Physical phones, desktop installation and meeting apps still need verification.</p></details>
   </section>
-
-  <!-- ====================================================================
-       Installation Guide Summary
-       ==================================================================== -->
-  <section class="section-py" id="documentation" style="background: rgba(14, 20, 34, 0.4);">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">Getting Started</span>
-        <h2 class="section-title">Quick Installation Guide</h2>
-        <p class="section-subtitle">
-          Follow these simple steps to install Camzyu and use it across your favorite video tools.
-        </p>
-      </div>
-
-      <div class="row justify-content-center">
-        <div class="col-lg-9">
-          <div class="feature-card p-4 p-md-5 mb-4">
-            <ol class="text-muted-custom mb-4" style="line-height: 2; padding-left: 1.25rem;">
-              <li><strong class="text-white">Download the Windows installer:</strong> Get <code class="text-green">Camzyu-Windows-v1.0.0-Setup.exe</code> from above.</li>
-              <li><strong class="text-white">Run the Camzyu setup wizard:</strong> Follow the on-screen prompts to install the virtual camera driver.</li>
-              <li><strong class="text-white">Open your video app:</strong> Launch OBS Studio, Zoom, Microsoft Teams, Google Meet, Discord, or Skype.</li>
-              <li><strong class="text-white">Select Camzyu:</strong> In your app settings, choose <strong class="text-white">Camzyu</strong> as your Camera.</li>
-              <li><strong class="text-white">Connect your Android device:</strong> Start streaming in the Camzyu Android app over 5 GHz Wi-Fi or USB tethering to transmit your live camera feed!</li>
-            </ol>
-
-            <div class="d-flex flex-wrap gap-3">
-              <a href="https://github.com/ybrdigital/camzyu/blob/main/docs/installation.md" target="_blank" rel="noopener noreferrer" class="btn-primary-green fs-sm py-2 px-3">
-                <i class="fas fa-book-open"></i> View Detailed Installation Docs
-              </a>
-              <a href="https://github.com/ybrdigital/camzyu/blob/main/docs/troubleshooting.md" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark fs-sm py-2 px-3">
-                <i class="fas fa-wrench"></i> Troubleshooting Guide
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ====================================================================
-       Free Plugin Section
-       ==================================================================== -->
-  <section class="section-py" id="freeware">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-lg-10">
-          <div class="open-source-box text-center">
-            <div class="hero-pill mb-3">
-              <i class="fas fa-gift"></i>
-              <span>Free PC Plugin</span>
-            </div>
-
-            <h2 class="section-title mb-3">Professional Streaming &amp; Webcam. 100% Free.</h2>
-
-            <p class="hero-desc mx-auto mb-4">
-              Camzyu PC Plugin is high-performance freeware provided by YBR Digital. Download the PC installer, connect your phone over Wi-Fi or USB tethering, and enjoy pristine video in Zoom, Google Meet, Teams, Discord, and OBS Studio.
-            </p>
-
-            <div class="d-flex flex-wrap justify-content-center gap-3 mb-4">
-              <a href="#download" class="btn-primary-green">
-                <i class="fas fa-download fs-5"></i> Download PC Plugin
-              </a>
-              <a href="https://github.com/ybrdigital/camzyu/blob/main/docs/installation.md" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">
-                <i class="fas fa-book fs-5"></i> Setup Guide
-              </a>
-              <a href="https://github.com/ybrdigital/camzyu/issues" target="_blank" rel="noopener noreferrer" class="btn-secondary-dark">
-                <i class="fas fa-bug fs-5"></i> Report an Issue
-              </a>
-            </div>
-
-            <p class="fs-xs text-dim mb-0">
-              * Note: The Camzyu Android mobile application is distributed separately through the Google Play Store.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ====================================================================
-       FAQ Section
-       ==================================================================== -->
-  <section class="section-py" id="faq">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">Got Questions?</span>
-        <h2 class="section-title">Frequently Asked Questions</h2>
-        <p class="section-subtitle">
-          Everything you need to know about Camzyu, supported video tools, and features.
-        </p>
-      </div>
-
-      <div class="row justify-content-center">
-        <div class="col-lg-9">
-          <div class="accordion accordion-custom" id="faqAccordion">
-
-            <!-- FAQ 1 -->
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingOne">
-                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                  What is Camzyu?
-                </button>
-              </h2>
-              <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
-                <div class="accordion-body">
-                  Camzyu is a high-performance streaming camera solution that turns your Android smartphone into a studio-grade PC webcam. It captures hardware-accelerated video (up to 4K 60 FPS), transmitting it directly over 5 GHz Wi-Fi or wired USB to Windows PC—compatible with OBS Studio, Zoom, Microsoft Teams, Google Meet, Discord, Skype, and any desktop video app.
-                </div>
-              </div>
-            </div>
-
-            <!-- FAQ 2 -->
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingTwo">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                  Is Camzyu free?
-                </button>
-              </h2>
-              <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
-                <div class="accordion-body">
-                  Yes! The Camzyu PC Plugin is 100% free software. The companion Camzyu Android mobile application is available on Google Play with optional Pro upgrades for creators desiring 4K UHD and 60 FPS studio presets.
-                </div>
-              </div>
-            </div>
-
-            <!-- FAQ 3 -->
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingThree">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                  Which tools and applications are supported?
-                </button>
-              </h2>
-              <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
-                <div class="accordion-body">
-                  Camzyu installs a standard Windows DirectShow virtual camera driver, making it fully compatible with OBS Studio (28.0 through 31.0+), Zoom, Microsoft Teams, Google Meet, Discord, Skype, Streamlabs Desktop, vMix, XSplit, Webex, and all web browsers (Chrome, Edge, Firefox, Brave) on Windows 10 and Windows 11 (64-bit).
-                </div>
-              </div>
-            </div>
-
-            <!-- FAQ 4 -->
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingFour">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
-                  Does Camzyu support USB?
-                </button>
-              </h2>
-              <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
-                <div class="accordion-body">
-                  Yes! Camzyu supports wired USB connections via standard Android USB Tethering. Simply enable USB tethering in your phone settings, and Camzyu auto-detects the wired high-speed connection for minimum latency and zero packet loss.
-                </div>
-              </div>
-            </div>
-
-            <!-- FAQ 5 -->
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingFive">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
-                  Does Camzyu support Wi-Fi?
-                </button>
-              </h2>
-              <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
-                <div class="accordion-body">
-                  Yes! Camzyu connects over local Wi-Fi networks. We strongly recommend a 5 GHz Wi-Fi connection for stable 1080p and 4K 60 FPS streaming. The plugin includes automatic UDP broadcast discovery on port 7113 to detect your phone automatically.
-                </div>
-              </div>
-            </div>
-
-            <!-- FAQ 6 -->
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingSix">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
-                  How do I install Camzyu on Windows?
-                </button>
-              </h2>
-              <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#faqAccordion">
-                <div class="accordion-body">
-                  Simply download <code class="text-green">Camzyu-Windows-v1.0.0-Setup.exe</code> and run the installer. Once setup is complete, Camzyu is immediately available in the camera dropdown of all your desktop video tools.
-                </div>
-              </div>
-            </div>
-
-            <!-- FAQ 7 -->
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingSeven">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
-                  Where are official releases and documentation hosted?
-                </button>
-              </h2>
-              <div id="collapseSeven" class="accordion-collapse collapse" aria-labelledby="headingSeven" data-bs-parent="#faqAccordion">
-                <div class="accordion-body">
-                  Official binary releases, setup documentation, and the issue tracker for Camzyu are hosted on GitHub at <a href="https://github.com/ybrdigital/camzyu" target="_blank" rel="noopener noreferrer" class="text-green">https://github.com/ybrdigital/camzyu</a>.
-                </div>
-              </div>
-            </div>
-
-            <!-- FAQ 8 -->
-            <div class="accordion-item">
-              <h2 class="accordion-header" id="headingEight">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
-                  Is Camzyu open source?
-                </button>
-              </h2>
-              <div id="collapseEight" class="accordion-collapse collapse" aria-labelledby="headingEight" data-bs-parent="#faqAccordion">
-                <div class="accordion-body">
-                  Camzyu PC Plugin is 100% free software (freeware, closed-source). Both the PC Plugin and the Android app are proprietary products developed by YBR Digital. Camzyu operates entirely peer-to-peer over your local network or USB link without any cloud backend servers. This repository serves as the official distribution and documentation portal.
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ====================================================================
-       Footer
-       ==================================================================== -->
-  <footer class="footer-custom" id="support">
-    <div class="container">
-      <div class="row g-4 justify-content-between">
-        <div class="col-lg-4">
-          <div class="footer-brand">
-            <img src="assets/img/logo.png" alt="Camzyu Logo" width="36" height="36" class="rounded-3">
-            <span>Camzyu</span>
-          </div>
-          <p class="text-muted-custom fs-sm mb-3">
-            Webcam for PC. Turn your Android phone into a high-performance webcam engineered for meetings, live streams, and video recording.
-          </p>
-          <div class="d-flex align-items-center gap-2">
-            <span class="badge bg-dark border border-secondary text-dim fs-xs">Brand: YBR Digital</span>
-            <span class="badge bg-dark border border-secondary text-dim fs-xs">License: Free Software (Freeware)</span>
-          </div>
-        </div>
-
-        <div class="col-sm-6 col-lg-2">
-          <h6 class="text-white fw-bold mb-3 fs-sm text-uppercase">Navigation</h6>
-          <ul class="footer-links-list">
-            <li><a href="#features">Features</a></li>
-            <li><a href="#how-it-works">How It Works</a></li>
-            <li><a href="#download">Download Plugin</a></li>
-            <li><a href="#faq">FAQ</a></li>
-          </ul>
-        </div>
-
-        <div class="col-sm-6 col-lg-3">
-          <h6 class="text-white fw-bold mb-3 fs-sm text-uppercase">Documentation &amp; Releases</h6>
-          <ul class="footer-links-list">
-            <li><a href="https://github.com/ybrdigital/camzyu" target="_blank" rel="noopener noreferrer"><i class="fab fa-github me-1"></i> GitHub Repository</a></li>
-            <li><a href="https://github.com/ybrdigital/camzyu/blob/main/docs/installation.md" target="_blank" rel="noopener noreferrer"><i class="fas fa-book me-1"></i> Installation Guide</a></li>
-            <li><a href="https://github.com/ybrdigital/camzyu/blob/main/docs/troubleshooting.md" target="_blank" rel="noopener noreferrer"><i class="fas fa-wrench me-1"></i> Troubleshooting</a></li>
-            <li><a href="https://github.com/ybrdigital/camzyu/blob/main/LICENSE" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-contract me-1"></i> Freeware License (EULA)</a></li>
-            <li><a href="https://github.com/ybrdigital/camzyu/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer"><i class="fas fa-shield-alt me-1"></i> Maintenance Policy</a></li>
-            <li><a href="https://github.com/ybrdigital/camzyu/blob/main/THIRD_PARTY_LICENSES.md" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-lines me-1"></i> Third-Party Notices</a></li>
-          </ul>
-        </div>
-
-        <div class="col-sm-6 col-lg-3">
-          <h6 class="text-white fw-bold mb-3 fs-sm text-uppercase">Support &amp; Legal</h6>
-          <ul class="footer-links-list">
-            <li><a href="mailto:info@ybrdigital.in"><i class="far fa-envelope me-1"></i> info@ybrdigital.in</a></li>
-            <li><a href="https://www.ybrdigital.in" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe me-1"></i> YBR Digital Website</a></li>
-            <li><a href="https://play.google.com/store/apps/details?id=com.briyoom.camzyu" target="_blank" rel="noopener noreferrer"><i class="fab fa-google-play me-1"></i> Google Play Store</a></li>
-            <li><a href="https://ybrdigital.in/camzyu/privacy-policy" target="_blank" rel="noopener noreferrer"><i class="fas fa-shield-halved me-1"></i> Privacy Policy</a></li>
-            <li><a href="https://ybrdigital.in/camzyu/terms-of-service" target="_blank" rel="noopener noreferrer"><i class="fas fa-file-signature me-1"></i> Terms of Service</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <div class="row align-items-center">
-          <div class="col-md-7 mb-2 mb-md-0">
-            &copy; 2026 <strong>Camzyu</strong> &bull; Developed by <strong>Yash Rayjada</strong> (<a href="https://www.ybrdigital.in" target="_blank" class="text-muted text-decoration-none">YBR Digital</a>). All rights reserved.
-          </div>
-          <div class="col-md-5 text-md-end">
-            <span class="text-dim fs-xs">
-              OBS&reg; and OBS Studio&reg; are registered trademarks of Wizards of OBS LLC. Camzyu is an independent software product and is not affiliated with, sponsored by, or endorsed by the OBS Project or Wizards of OBS LLC.
-            </span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Bootstrap 5.3.3 JS Bundle -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Custom Main JS -->
-  <script src="js/main.js"></script>
+</main>
+<footer id="support"><div class="wrap"><strong>© 2026 YBR Digital</strong><a href="mailto:info@ybrdigital.in">Support</a><a href="https://github.com/ybrdigital/camzyu">GitHub ↗</a><a href="privacy-policy.html">Privacy</a><a href="terms-of-service.html">Terms</a></div></footer>
+<script src="js/main.js"></script>
 </body>
 </html>

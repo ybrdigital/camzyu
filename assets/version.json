@@ -1,17 +1,35 @@
 {
-  "product": "Camzyu PC Plugin",
-  "version": "1.0.0",
-  "tag": "v1.0.0",
-  "releaseDate": "November 19, 2026",
+  "product": "Camzyu Connect",
+  "version": "1.2.0",
+  "tag": "v1.2.0",
+  "releaseDate": "December 19, 2026",
   "windowsCompatibility": "Windows 10 / Windows 11 (64-bit)",
   "appCompatibility": "Zoom, Google Meet, Microsoft Teams, Discord, OBS Studio",
   "architecture": "x64",
   "licenseType": "Free Software (Freeware)",
-  "installerFilename": "Camzyu-Windows-v1.0.0-Setup.exe",
-  "installerPath": "assets/downloads/v1.0.0/Camzyu-Windows-v1.0.0-Setup.exe",
-  "downloadUrl": "assets/downloads/v1.0.0/Camzyu-Windows-v1.0.0-Setup.exe",
-  "githubReleaseUrl": "https://github.com/ybrdigital/camzyu/releases",
-  "fileSize": "12.4 MB",
-  "fileSizeBytes": 12419788,
-  "sha256": "FDA5DBF3A8CCF87C368744F509102DA46D35FA9FFBB5B31E283C5CC268A9C228"
+  "installerFilename": "Camzyu-Windows-v1.2.0-Setup.exe",
+  "installerPath": "https://github.com/ybrdigital/camzyu/releases/download/v1.2.0/Camzyu-Windows-v1.2.0-Setup.exe",
+  "downloadUrl": "https://github.com/ybrdigital/camzyu/releases/download/v1.2.0/Camzyu-Windows-v1.2.0-Setup.exe",
+  "githubReleaseUrl": "https://github.com/ybrdigital/camzyu/releases/tag/v1.2.0",
+  "fileSize": "12.5 MB",
+  "fileSizeBytes": 12487862,
+  "sha256": "CDCE8EDFA49632E9A7E29266509BA0CAF3618ED65650B33F0B403CFEA1B388D9",
+  "linux": {
+    "platform": "Ubuntu 24.04 x86-64",
+    "status": "preview",
+    "packages": [
+      {
+        "filename": "Camzyu-Linux-v1.2.0-x86_64.deb",
+        "downloadUrl": "https://github.com/ybrdigital/camzyu/releases/download/v1.2.0/Camzyu-Linux-v1.2.0-x86_64.deb",
+        "fileSizeBytes": 87144,
+        "sha256": "030C794F8ED8F9B7D27A075E7FAB2DD992E48E273D934FFA4CACFB3AF15A9B6E"
+      },
+      {
+        "filename": "Camzyu-Linux-v1.2.0-x86_64.tar.gz",
+        "downloadUrl": "https://github.com/ybrdigital/camzyu/releases/download/v1.2.0/Camzyu-Linux-v1.2.0-x86_64.tar.gz",
+        "fileSizeBytes": 86286,
+        "sha256": "DED81ED2A817337888794464144254A084D83C4F94F52CCD00BAEBDE8E1A3D6E"
+      }
+    ]
+  }
 }

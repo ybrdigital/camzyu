@@ -5,6 +5,12 @@ This guide covers common issues, diagnostic procedures, firewall configuration, 
 
 ---
 
+## Ubuntu 24.04 preview
+
+Check the [setup steps](installation.md) and run `cat /sys/class/video4linux/video*/name` to look for Camzyu. Check device permissions and restart the video app after starting the stream. For microphone issues, run `wpctl status` and relaunch Connect after PipeWire starts.
+
+## Windows
+
 ## 1. Camzyu Camera is Not Appearing in Video Apps
 
 ### Symptoms

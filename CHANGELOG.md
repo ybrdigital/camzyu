@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.2.0](https://github.com/ybrdigital/camzyu/releases/tag/v1.2.0) - 2026-12-19
+
+- Updated Camzyu Connect for Windows with a redesigned camera interface and GitHub release checks.
+- Added an Ubuntu 24.04 x86-64 preview with V4L2 video and PipeWire microphone support.
+- Redesigned the download page and added platform-specific installation steps and checksums.
+
 ## [1.0.0] - 2026-11-17
 
 ### Added

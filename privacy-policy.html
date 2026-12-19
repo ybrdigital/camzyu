@@ -115,11 +115,11 @@
   
   <div class="meta-box">
     <p><strong>Mobile Application:</strong> Camzyu Android App (Proprietary, distributed via Google Play)</p>
-    <p><strong>Desktop Plugin:</strong> Camzyu PC Plugin (Free Freeware (Closed-Source))</p>
+    <p><strong>Desktop Plugin:</strong> Camzyu Connect (Windows and Linux)</p>
     <p><strong>Developer / Maintainer:</strong> Yash Rayjada (YBR Digital)</p>
     <p><strong>Official Website:</strong> <a href="https://ybrdigital.github.io/camzyu/" target="_blank">https://ybrdigital.github.io/camzyu/</a></p>
     <p><strong>Support &amp; Privacy Contact:</strong> <a href="mailto:info@ybrdigital.in">info@ybrdigital.in</a></p>
-    <p><strong>Effective Date:</strong> September 25, 2026 (Updated November 2026)</p>
+    <p><strong>Effective Date:</strong> September 25, 2026 (Updated December 2026)</p>
   </div>
 
   <div class="highlight-box">
@@ -143,7 +143,8 @@
       <ul>
         <li><strong>UDP Port 7113 (Inbound on PC):</strong> Device discovery beacon sent by the Android app across the local subnet to detect available devices.</li>
         <li><strong>TCP Port 7110 (Outbound to Phone):</strong> Control and handshake connection for remote camera settings (zoom, focus, exposure, torch).</li>
-        <li><strong>TCP Port 7111 (Outbound to Phone):</strong> Dedicated raw video media stream socket.</li>
+        <li><strong>TCP Port 7111 (Outbound to Phone):</strong> Video stream.</li>
+        <li><strong>TCP Port 7112 (Outbound to Phone)</strong> carries optional audio on supported clients. Pairing is automatic and streams are unencrypted. Use a trusted network or USB tethering.</li>
       </ul>
     </li>
     <li><strong>No Cloud Relay or Intermediate Servers:</strong> Video frames are never transmitted across the public internet, content delivery networks (CDNs), or third-party cloud storage.</li>
@@ -164,6 +165,11 @@
       </tr>
     </thead>
     <tbody>
+      <tr>
+        <td><code>android.permission.RECORD_AUDIO</code></td>
+        <td>Runtime</td>
+        <td>Captures microphone audio for the local stream when you enable audio.</td>
+      </tr>
       <tr>
         <td><code>android.permission.CAMERA</code></td>
         <td>Dangerous / Runtime</td>
@@ -226,8 +232,9 @@
   </p>
   <ul>
     <li><strong>DirectShow Virtual Camera:</strong> The software registers a standard DirectShow video capture filter on Windows that desktop applications access locally.</li>
-    <li><strong>Zero Telemetry:</strong> The desktop software contains zero tracking scripts, analytics libraries, advertising SDKs, or external internet connections.</li>
-    <li><strong>Desktop Installer:</strong> The setup installer places binaries in <code>C:\Program Files\Camzyu\</code> and registers the DirectShow virtual camera driver. It collects no personal information.</li>
+    <li><strong>Linux preview</strong> uses a V4L2 loopback camera and an optional PipeWire microphone input.</li>
+    <li><strong>Update checks</strong> contact GitHub for release information. These requests expose the requesting IP address to GitHub and do not include your camera or microphone stream.</li>
+    <li><strong>Windows Installer:</strong> The setup installer places binaries in <code>C:\Program Files\Camzyu\</code> and registers the DirectShow virtual camera driver. It collects no personal information.</li>
     <li><strong>Official Portal:</strong> Official binary releases, setup documentation, and the issue tracker for Camzyu are hosted at <a href="https://github.com/ybrdigital/camzyu" target="_blank">https://github.com/ybrdigital/camzyu</a>.</li>
   </ul>
 
@@ -302,7 +309,7 @@
   </p>
   <div class="meta-box">
     <p><strong>Developer / Maintainer:</strong> Yash Rayjada (YBR Digital)</p>
-    <p><strong>Product:</strong> Camzyu (Android App &amp; Windows PC Plugin)</p>
+    <p><strong>Product:</strong> Camzyu (Android App &amp; Windows and Linux desktop apps)</p>
     <p><strong>Support &amp; Privacy Contact:</strong> <a href="mailto:info@ybrdigital.in">info@ybrdigital.in</a></p>
     <p><strong>Official Website:</strong> <a href="https://ybrdigital.github.io/camzyu/" target="_blank">https://ybrdigital.github.io/camzyu/</a></p>
     <p><strong>GitHub Repository:</strong> <a href="https://github.com/ybrdigital/camzyu" target="_blank">https://github.com/ybrdigital/camzyu</a></p>

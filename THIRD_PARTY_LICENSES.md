@@ -1,4 +1,4 @@
-﻿# Third-Party Notices & Licenses
+# Third-Party Notices & Licenses
 
 This document lists the third-party software, libraries, and open-source components utilized by the **Camzyu PC Plugin** binary distribution and the official website, along with their respective copyright notices and license terms.
 
@@ -17,7 +17,7 @@ This document lists the third-party software, libraries, and open-source compone
 - **Project**: [Inno Setup](https://jrsoftware.org/isinfo.php)
 - **Copyright**: &copy; 1997–2026 Jordan Russell, Martijn Laan
 - **License**: Modified BSD-style Inno Setup License
-- **Usage**: Packaging the Windows 64-bit installer executable (`Camzyu-Windows-v1.0.0-Setup.exe`).
+- **Usage**: Packaging the Windows 64-bit installer executable (`Camzyu-Windows-v1.2.0-Setup.exe`).
 
 ### 1.3 Windows Platform SDK & DirectShow
 - **Provider**: Microsoft Corporation
@@ -28,18 +28,9 @@ This document lists the third-party software, libraries, and open-source compone
 
 ## 2. Website & Documentation Assets
 
-### 2.1 Bootstrap 5.3.3
-- **Project**: [Bootstrap](https://getbootstrap.com/)
-- **Copyright**: &copy; 2011–2026 The Bootstrap Authors
-- **License**: MIT License
+### Manrope
 
-### 2.2 FontAwesome Free 6.5.1
-- **Project**: [Font Awesome](https://fontawesome.com/)
-- **License**: Icons: CC BY 4.0; Fonts: SIL OFL 1.1; Code: MIT License
-
-### 2.3 Google Fonts (Plus Jakarta Sans & JetBrains Mono)
-- **Plus Jakarta Sans**: SIL Open Font License, 1.1 (TokyoType / Gumpita Rahayu)
-- **JetBrains Mono**: SIL Open Font License, 1.1 (JetBrains)
+The website serves Manrope locally under the [SIL Open Font License](assets/fonts/LICENSE).
 
 ---
 
